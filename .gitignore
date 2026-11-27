@@ -1,0 +1,29 @@
+# Large data and model artifacts
+data/
+out/
+checkpoints/
+*_smoke/
+*.pt
+*.bin
+*.pth
+
+# Generated environment snapshot
+requirements-freeze.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+*.code-workspace
+.DS_Store
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
